@@ -1,0 +1,33 @@
+# Terraform working directories
+**/.terraform/
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+
+# Saved plans
+*.tfplan
+tfplan
+
+# Recovery evidence
+/recovery/
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Credentials
+.env
+.env.*
+*.secret.tfvars
+*.secret.tfvars.json
+
+# Terraform overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration
+.terraformrc
+terraform.rc
