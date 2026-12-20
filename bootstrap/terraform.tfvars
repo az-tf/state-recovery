@@ -1,0 +1,6 @@
+location                     = "uksouth"
+backend_rg_name = "rg-tfstate-backend-dev-uks-001"
+workload_rg_name = "rg-tfstate-app-dev-uks-001"
+sa_name = "sttfrecuks089037a5"
+container_name               = "tfstate"
+operator_object_id           = "3d301faf-42c5-445d-b4f3-02e74b7ae97e"
