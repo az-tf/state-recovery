@@ -42,8 +42,6 @@ resource "azurerm_storage_account" "backend_sa" {
   }
 
   tags = local.tags
-
-
 }
 
 resource "azurerm_storage_container" "state"{
